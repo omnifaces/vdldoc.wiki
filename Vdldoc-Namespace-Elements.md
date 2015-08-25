@@ -88,7 +88,7 @@ description.
 
 ## Deprecation (v1.2-2.1)
 
-Note: the `vdldoc:deprecation` element has been deprecated as of version
+**Note:** the `vdldoc:deprecation` element has been deprecated as of version
 2.1. Please use `vdldoc:deprecated` instead.
 
 ---
