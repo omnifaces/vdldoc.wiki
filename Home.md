@@ -1,8 +1,14 @@
-# `vdldoc` Elements
+# Vdldoc
 
-Vdldoc has recently added some new features so that you can add more
-information to your documentation. Each of these new features require
-the use of the `vdldoc` namespace in your `taglib.xml` file or your
+Please visit <http://vdldoc.omnifaces.org/>, the Vdldoc home page for more
+general information about Vdldoc.
+
+## `vdldoc` Elements
+
+Vdldoc extends the default JSF documentation features in order to
+include information such as component deprecation and version
+information in your documentation. To use these extension elements, you
+must specify the `vdldoc` namespace in your `taglib.xml` file or your
 composite component `.xhtml` file. To utilize the new `vdldoc`
 namespace, simply add `xmlns:vdldoc="http://vdldoc.omnifaces.org"` to the
 `facelet-taglib` element in your `taglib.xml` file, or if you are using
@@ -13,14 +19,14 @@ element in your `.xhtml` file.
 **Note:** Vdldoc 1.2 uses the namespace `http://vdldoc.org/vdldoc`.
 Version 2.0+ uses the namespace `http://vdldoc.omnifaces.org`.
 
-## Vdldoc Elements:
+### Vdldoc Elements:
 
 - [`vdldoc:deprecated`](https://github.com/omnifaces/vdldoc/wiki/vdldoc:deprecated) (v2.1+)
 - [`vdldoc:deprecation`](https://github.com/omnifaces/vdldoc/wiki/vdldoc:deprecation) (v1.2-2.1)
 - [`vdldoc:example-url`](https://github.com/omnifaces/vdldoc/wiki/vdldoc:example-url) (v1.2+)
 - [`vdldoc:since`](https://github.com/omnifaces/vdldoc/wiki/vdldoc:since) (v1.2+)
 
-## Vdldoc XML Schema
+### Vdldoc XML Schema
 
 If you want to specify the `.xml` schema to your file for
 validation purposes, you can specify it in the `xsi:schemaLocation`
