@@ -1,3 +1,7 @@
+**Note:** This documentation is out of date. Please visit
+<http://vdldoc.omnifaces.org/> for more up to date information.
+***
+
 # Vdldoc
 
 Vdldoc is a forked and rewritten version of old JSP TLDdoc Generator as
