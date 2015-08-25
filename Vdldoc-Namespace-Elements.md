@@ -86,7 +86,7 @@ description.
 ---
 
 
-## Deprecation
+## Deprecation (v1.2-2.1)
 
 Note: the `vdldoc:deprecation` element has been deprecated as of version
 2.1. Please use `vdldoc:deprecated` instead.
@@ -148,7 +148,7 @@ description.
 ---
 
 
-## Example URL
+## Example URL (v1.2+)
 
 The `vdldoc:example-url` element can be used to create a link which will
 direct developers to example usage of the tag.
@@ -202,7 +202,7 @@ Example usage of this component can be found at:
 
 ---
 
-## Since
+## Since (v1.2+)
 
 The `vdldoc:since` element can be used to display version information to
 developers.
