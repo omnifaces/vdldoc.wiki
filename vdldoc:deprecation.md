@@ -1,4 +1,4 @@
-## Deprecation (v1.2-2.1)
+# Deprecation (v1.2-2.1)
 
 **Note:** the `vdldoc:deprecation` element has been deprecated as of version
 2.1. Please use [`vdldoc:deprecated`](https://github.com/omnifaces/vdldoc/wiki/vdldoc:deprecated)
@@ -11,7 +11,7 @@ name and attribute name(s) will be ~~strikethrough~~ formatted. If
 specified, a deprecation message for the tag will preceed the tag
 description.
 
-### Example `taglib.xml` usage:
+## Example `taglib.xml` usage:
 
 ```xml
 <tag>
@@ -31,7 +31,7 @@ description.
 </tag>
 ```
 
-### Example composite component usage:
+## Example composite component usage:
 
 ```xml
 <cc:interface shortDescription="This is a:oldTag.">
@@ -45,7 +45,7 @@ description.
 </cc:interface>
 ```
 
-### Sample Tag Page Output:
+## Sample Tag Page Output:
 
 ...
 
